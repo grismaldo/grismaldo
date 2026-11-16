@@ -4,7 +4,7 @@
 
 <p align="center">
   <strong>Grismaldo Bope</strong> (Gris)<br>
-  Portoviejo, Ecuador<br>
+  Manabí, Ecuador<br>
   <em>emprendedor, medicina, construye</em>
 </p>
 
@@ -20,7 +20,7 @@ Construyo productos, estudio Medicina y escribo sobre lo que quiero. El resto vi
 
 **Ahora**
 
-Estudiando — 8º semestre de Medicina  
+Estudiando — 9º semestre de Medicina  
 Construyendo — GrisBon y [SmartFlip](https://grismaldo.com/projects/smartflip)  
 Escribiendo — [artículos](https://grismaldo.com/blog)
 
@@ -38,10 +38,10 @@ App educativa que convierte temas, apuntes o documentos en flashcards, quizzes y
 
 Sitio — [grismaldo.com](https://grismaldo.com)  
 GitHub — [grismaldo](https://github.com/grismaldo)  
-LinkedIn — [grisbope](https://www.linkedin.com/in/grisbope)  
+LinkedIn — [grisbope](https://www.linkedin.com/in/grismaldo)  
 Instagram — [@grisbope](https://instagram.com/grisbope)  
 X — [@grisbope](https://x.com/grisbope)  
-Correo — [contact@grismaldo.com](mailto:contact@grismaldo.com)
+Correo — [contact@grismaldo.com](mailto:grisbope@gmail.com)
 
 <br>
 
